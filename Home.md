@@ -1,1 +1,29 @@
-Welcome to the shikuchoson-hazardmap-template wiki!
+# 利用例
+
+shikuchoson-hazardmap-template 利用例のリンク集です。\
+テンプレートを使用してハザードマップを作成した場合は、ぜひこちらのリンク集に追加してください！
+
+右上または[こちら](https://github.com/sankichi92/shikuchoson-hazardmap-template/wiki/Home/_edit)から編集できます。\
+詳しい操作方法は [GitHub のドキュメント](https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages) を参照してください。\
+また、都道府県、市区町村の並び順は[全国地方公共団体コード](https://www.soumu.go.jp/denshijiti/code.html)に従うものとします。
+
+GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https://github.com/topics/shikuchoson-hazardmap) もあります。\
+よければこちらもリポジトリに設定してください。
+
+## 東京都
+
+- 八王子市
+  - https://sankichi.net/hachioji-hazardmap/
+
+## 福井県
+
+- 鯖江市
+  - https://code4fukui.github.io/sabae-hazardmap/
+- 越前市
+  - https://code4fukui.github.io/echizencity-hazardmap/
+
+# 紹介記事
+
+shikuchoson-hazardmap-template 紹介記事へのリンク集です。こちらも自由に追加してください。
+
+- [Tokyo OSS Party!! 最優秀賞を早速活用して鯖江市＆越前市ハザードマップアプリ作成＆公開 #sabae #echizen #opendata #codefor / 福野泰介の一日一創 / Create every day by Taisuke Fukuno](https://fukuno.jig.jp/3420)
