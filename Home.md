@@ -15,6 +15,11 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 - 八王子市
   - https://sankichi.net/hachioji-hazardmap/
 
+## 千葉県
+
+- 市川市
+  - https://github.com/MotoyaTakashi/ichikawa-hazardmap/
+
 ## 埼玉県
 
 - 深谷市
