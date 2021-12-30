@@ -25,7 +25,7 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 - 深谷市
   - https://riesaito345.github.io/fukayacity-hazardmap/
 - 熊谷市
-  - https://riesaito345.github.io/kumagayacity-hazardmap/
+  - https://riesaito345.github.io/kumagaya-hazardmap/
 
 ## 京都府
 
