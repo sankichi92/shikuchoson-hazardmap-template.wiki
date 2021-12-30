@@ -18,7 +18,7 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 ## 千葉県
 
 - 市川市
-  - https://github.com/MotoyaTakashi/ichikawa-hazardmap/
+  - https://MotoyaTakashi.github.io/ichikawa-hazardmap/
 
 ## 埼玉県
 
