@@ -22,6 +22,11 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 - 越前市
   - https://code4fukui.github.io/echizencity-hazardmap/
 
+## 山口県
+
+- 美祢市
+  - https://kmurata01.github.io/test/
+
 # 紹介記事
 
 shikuchoson-hazardmap-template 紹介記事へのリンク集です。こちらも自由に追加してください。
