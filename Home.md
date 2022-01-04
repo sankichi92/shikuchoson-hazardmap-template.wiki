@@ -14,6 +14,8 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 
 - 八王子市
   - https://sankichi.net/hachioji-hazardmap/
+- 小笠原村
+  - https://motoyatakashi.github.io/ogasawara-hazardmap/
 
 ## 千葉県
 
