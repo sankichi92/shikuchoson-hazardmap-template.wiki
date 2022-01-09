@@ -46,6 +46,11 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 - 美祢市
   - https://kmurata01.github.io/test/
 
+## 鹿児島県
+
+- 薩摩川内市
+  - https://kosukedomae.github.io/satsumasendai-hazardmap/
+
 # 紹介記事
 
 shikuchoson-hazardmap-template 紹介記事へのリンク集です。こちらも自由に追加してください。
