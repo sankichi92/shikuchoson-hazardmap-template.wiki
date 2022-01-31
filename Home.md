@@ -55,5 +55,5 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 
 shikuchoson-hazardmap-template 紹介記事へのリンク集です。こちらも自由に追加してください。
 
-- 2021-12-05 [Tokyo OSS Party!! 最優秀賞を早速活用して鯖江市＆越前市ハザードマップアプリ作成＆公開 #sabae #echizen #opendata #codefor / 福野泰介の一日一創 / Create every day by Taisuke Fukuno](https://fukuno.jig.jp/3420)
 - 2022-01-06 [DXな日常・OSS共創サービスを始めましょう！！｜東京都・区市町村CIOフォーラム｜note](https://note.com/tokyo_cio_forum/n/na1c3a8a0148a)
+- 2021-12-05 [Tokyo OSS Party!! 最優秀賞を早速活用して鯖江市＆越前市ハザードマップアプリ作成＆公開 #sabae #echizen #opendata #codefor / 福野泰介の一日一創 / Create every day by Taisuke Fukuno](https://fukuno.jig.jp/3420)
