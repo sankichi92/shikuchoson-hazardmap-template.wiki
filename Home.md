@@ -55,6 +55,7 @@ GitHub リポジトリのトピックとして [`shikuchoson-hazardmap`](https:/
 
 shikuchoson-hazardmap-template 紹介記事へのリンク集です。こちらも自由に追加してください。
 
+- 2023-02-09 [【東京デジタルアカデミー】行政課題対応・ハンズオン研修「OSS（オープンソースソフトウェア）を活用したハザードマップ 」を開催しました｜東京都・区市町村CIOフォーラム｜note](https://note.com/tokyo_cio_forum/n/n371e35377487)
 - 2022-11-01 [OSSを活用した「八王子市防災マップ」｜八王子市公式ホームページ](https://www.city.hachioji.tokyo.jp/emergency/bousai/m12873/001/p031341.html)
 - 2022-01-06 [DXな日常・OSS共創サービスを始めましょう！！｜東京都・区市町村CIOフォーラム｜note](https://note.com/tokyo_cio_forum/n/na1c3a8a0148a)
 - 2021-12-05 [Tokyo OSS Party!! 最優秀賞を早速活用して鯖江市＆越前市ハザードマップアプリ作成＆公開 #sabae #echizen #opendata #codefor / 福野泰介の一日一創 / Create every day by Taisuke Fukuno](https://fukuno.jig.jp/3420)
